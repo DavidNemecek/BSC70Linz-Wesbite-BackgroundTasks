@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T04:19:16+01:00",
+  "updated_at": "2026-12-04T05:54:14+01:00",
   "source": "https://obv.tournamentsoftware.com",
   "search": {
     "query": "OÖBV Ligen",
@@ -47,24 +47,24 @@
     {
       "name": "BSC 70 Linz 2",
       "competition": "1.Klasse Nord",
-      "standing": 5,
-      "played": 3,
-      "points": 5,
+      "standing": 2,
+      "played": 4,
+      "points": 8,
       "team_url": "https://obv.tournamentsoftware.com/league/9FD2A396-1925-4644-8D8B-0C7C3713E69A/team/97",
       "table_url": "https://obv.tournamentsoftware.com/league/9FD2A396-1925-4644-8D8B-0C7C3713E69A/draw/23",
       "draw_id": 23,
       "row": [
-        "5",
+        "2",
         "BSC 70 Linz 2",
-        "3",
-        "1",
+        "4",
+        "2",
         "0",
         "2",
-        "5",
-        "10-14",
-        "20-31",
-        "580-676",
-        "L W L"
+        "8",
+        "17-15",
+        "35-34",
+        "846-830",
+        "L W L W"
       ]
     }
   ]
