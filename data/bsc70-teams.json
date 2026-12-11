@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T20:04:28+01:00",
+  "updated_at": "2026-12-11T21:18:46+01:00",
   "source": "https://obv.tournamentsoftware.com",
   "search": {
     "query": "OÖBV Ligen",
@@ -25,7 +25,7 @@
       "name": "BSC 70 Linz 1",
       "competition": "1.Landesliga",
       "standing": 4,
-      "played": 4,
+      "played": 5,
       "points": 8,
       "team_url": "https://obv.tournamentsoftware.com/league/9FD2A396-1925-4644-8D8B-0C7C3713E69A/team/68",
       "table_url": "https://obv.tournamentsoftware.com/league/9FD2A396-1925-4644-8D8B-0C7C3713E69A/draw/20",
@@ -33,15 +33,15 @@
       "row": [
         "4",
         "BSC 70 Linz 1",
-        "4",
+        "5",
         "2",
         "1",
-        "1",
+        "2",
         "8",
-        "17-15",
-        "39-37",
-        "971-928",
-        "W W L T"
+        "19-21",
+        "43-51",
+        "1147-1189",
+        "W W L T L"
       ]
     },
     {
